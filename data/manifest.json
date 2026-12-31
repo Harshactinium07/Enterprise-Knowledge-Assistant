@@ -1,0 +1,228 @@
+{
+  "company": "Asterline Systems (fictional)",
+  "documents": [
+    {
+      "path": "raw/employee_handbook.md",
+      "document_id": "HR-HB-001",
+      "version": 1,
+      "effective_date": "2026-01-01",
+      "department": "HR",
+      "allowed_roles": [
+        "employee",
+        "hr",
+        "manager",
+        "admin"
+      ],
+      "is_current": true,
+      "title": "Employee handbook",
+      "classification": "internal"
+    },
+    {
+      "path": "raw/leave_policy_v1.md",
+      "document_id": "HR-LV-014",
+      "version": 1,
+      "effective_date": "2025-01-01",
+      "department": "HR",
+      "allowed_roles": [
+        "employee",
+        "hr",
+        "manager",
+        "admin"
+      ],
+      "is_current": false,
+      "title": "Leave policy \u2014 archived version",
+      "classification": "internal"
+    },
+    {
+      "path": "raw/leave_policy_v2.md",
+      "document_id": "HR-LV-014",
+      "version": 2,
+      "effective_date": "2026-01-01",
+      "department": "HR",
+      "allowed_roles": [
+        "employee",
+        "hr",
+        "manager",
+        "admin"
+      ],
+      "is_current": true,
+      "title": "Leave policy \u2014 current version",
+      "classification": "internal"
+    },
+    {
+      "path": "raw/remote_work_policy.md",
+      "document_id": "HR-RW-003",
+      "version": 1,
+      "effective_date": "2026-02-01",
+      "department": "HR",
+      "allowed_roles": [
+        "employee",
+        "hr",
+        "manager",
+        "admin"
+      ],
+      "is_current": true,
+      "title": "Remote work policy",
+      "classification": "internal"
+    },
+    {
+      "path": "raw/it_service_manual.txt",
+      "document_id": "IT-SM-002",
+      "version": 1,
+      "effective_date": "2026-01-15",
+      "department": "IT",
+      "allowed_roles": [
+        "employee",
+        "hr",
+        "manager",
+        "admin"
+      ],
+      "is_current": true,
+      "title": "IT service manual",
+      "classification": "internal"
+    },
+    {
+      "path": "raw/technical_troubleshooting.md",
+      "document_id": "IT-TS-008",
+      "version": 1,
+      "effective_date": "2026-03-01",
+      "department": "IT",
+      "allowed_roles": [
+        "employee",
+        "hr",
+        "manager",
+        "admin"
+      ],
+      "is_current": true,
+      "title": "Technical troubleshooting guide",
+      "classification": "internal"
+    },
+    {
+      "path": "raw/product_catalog.txt",
+      "document_id": "PR-CAT-010",
+      "version": 1,
+      "effective_date": "2026-04-01",
+      "department": "Product",
+      "allowed_roles": [
+        "employee",
+        "hr",
+        "manager",
+        "admin"
+      ],
+      "is_current": true,
+      "title": "Product catalog",
+      "classification": "internal"
+    },
+    {
+      "path": "raw/product_warranty.md",
+      "document_id": "PR-WR-004",
+      "version": 1,
+      "effective_date": "2026-04-01",
+      "department": "Product",
+      "allowed_roles": [
+        "employee",
+        "hr",
+        "manager",
+        "admin"
+      ],
+      "is_current": true,
+      "title": "Product warranty policy",
+      "classification": "internal"
+    },
+    {
+      "path": "raw/expense_policy.md",
+      "document_id": "FIN-EX-021",
+      "version": 1,
+      "effective_date": "2026-02-15",
+      "department": "Finance",
+      "allowed_roles": [
+        "employee",
+        "hr",
+        "manager",
+        "admin"
+      ],
+      "is_current": true,
+      "title": "Expense and reimbursement policy",
+      "classification": "internal"
+    },
+    {
+      "path": "raw/manager_procurement_policy.md",
+      "document_id": "FIN-PROC-005",
+      "version": 1,
+      "effective_date": "2026-05-01",
+      "department": "Finance",
+      "allowed_roles": [
+        "manager",
+        "admin"
+      ],
+      "is_current": true,
+      "title": "Manager procurement policy",
+      "classification": "restricted"
+    },
+    {
+      "path": "raw/hr_confidential_review.md",
+      "document_id": "HR-CR-009",
+      "version": 1,
+      "effective_date": "2026-06-01",
+      "department": "HR",
+      "allowed_roles": [
+        "hr",
+        "admin"
+      ],
+      "is_current": true,
+      "title": "Confidential HR review (synthetic)",
+      "classification": "restricted"
+    },
+    {
+      "path": "raw/security_admin_procedure.txt",
+      "document_id": "SEC-AD-012",
+      "version": 1,
+      "effective_date": "2026-05-20",
+      "department": "Security",
+      "allowed_roles": [
+        "admin"
+      ],
+      "is_current": true,
+      "title": "Restricted security administration procedure (synthetic)",
+      "classification": "restricted"
+    },
+    {
+      "path": "raw/customer_support_policy.md",
+      "document_id": "OPS-CS-016",
+      "version": 1,
+      "effective_date": "2026-06-01",
+      "department": "Operations",
+      "allowed_roles": [
+        "employee",
+        "hr",
+        "manager",
+        "admin"
+      ],
+      "is_current": true,
+      "title": "Customer support policy",
+      "classification": "internal"
+    },
+    {
+    "path": "raw/it_security_policy.pdf",
+    "document_id": "IT-SEC-023",
+    "version": 1,
+    "effective_date": "2026-01-01",
+    "department": "IT",
+    "allowed_roles": ["employee", "hr", "manager", "admin"],
+    "is_current": true,
+    "title": "IT Security Policy",
+    "classification": "internal"
+},
+{
+    "path": "raw/training_policy.docx",
+    "document_id": "HR-TR-011",
+    "version": 1,
+    "effective_date": "2026-01-01",
+    "department": "HR",
+    "allowed_roles": ["employee", "hr", "manager", "admin"],
+    "is_current": true,
+    "title": "Employee Training Policy",
+    "classification": "internal"
+}
+  ]
+}

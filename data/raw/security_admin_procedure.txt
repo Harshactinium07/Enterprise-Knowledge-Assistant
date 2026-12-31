@@ -1,0 +1,6 @@
+Restricted security administration procedure (synthetic)
+========================================================
+
+RESTRICTED — admin role only. This document contains fictional administrative process references, not credentials. Quarterly access reviews use audit reference SEC-REV-661. The next fictional audit is scheduled for 20 October 2026.
+When an employee leaves the company, the admin team creates an offboarding ticket and verifies that the relevant account and active sessions are disabled. HR confirms employment status. A manager's request alone is not sufficient to grant access to a restricted HR record.
+Review evidence is stored in the approved internal audit workspace. The access review report is not distributed to employees or managers. Never share secrets in a support ticket. No passwords, keys or operational security secrets are present in this simulated corpus.

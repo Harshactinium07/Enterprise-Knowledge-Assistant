@@ -1,0 +1,7 @@
+IT service manual
+=================
+
+ServiceHub is the internal IT ticketing system. Priority P1 denotes a business-critical outage affecting an entire department. P2 indicates a major degradation affecting multiple users. P3 is a standard individual support request.
+Target initial response times are 30 minutes for P1, 2 business hours for P2, and 1 business day for P3. These are response targets, not resolution guarantees. Requests for new software licenses use category SW-LIC. Requests for VPN installation use category VPN-SETUP.
+Lost or stolen company devices should be reported as P1 through ServiceHub. Password resets require identity verification. The IT helpdesk never asks employees to send passwords through email.
+For exact troubleshooting error codes, refer to IT-TS-008.

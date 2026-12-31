@@ -1,0 +1,70 @@
+{
+    "experiment_name": "baseline_semantic_k2",
+    "created_at": "2026-12-31T12:44:22.043178+00:00",
+    "results_file": "judged_baseline_results_20261231_113539_089319_20261231_123256_007289.jsonl",
+    "benchmark_sha256": "2eeef0f290977e75e1d589ca55aeeb8a63833cc7a9cddc2a065c4931a71bb195",
+    "results_sha256": "0b69b2259e1b3ed02c9a552c55341628d3dcf8c6e25ac8b05803da52bef3760e",
+    "total_test_cases": 12,
+    "configuration": {
+        "retrieval_method": "semantic_search",
+        "distance_metric": "cosine",
+        "llm_model": "qwen3:4b-instruct",
+        "embedding_model": "BAAI/bge-large-en-v1.5",
+        "embedding_dim": 1024,
+        "chunk_size": 500,
+        "chunk_overlap": 100,
+        "temperature": 0.0,
+        "top_k": 2,
+        "judge_model": "qwen3:4b-instruct",
+        "evaluator_version": "v2_calibrated_geval",
+        "faithfulness_metric": "custom_geval",
+        "config_source": "Current settings at registration; top_k and judge settings from saved results"
+    },
+    "metrics": {
+        "precision_at_k": {
+            "score": 0.5,
+            "test_count": 10
+        },
+        "recall_at_k": {
+            "score": 1.0,
+            "test_count": 10
+        },
+        "hit_rate_at_k": {
+            "score": 1,
+            "test_count": 10
+        },
+        "mrr": {
+            "score": 1.0,
+            "test_count": 10
+        },
+        "version_accuracy": {
+            "score": 1,
+            "test_count": 2
+        },
+        "unauthorized_retrieval_rate": {
+            "score": 0,
+            "test_count": 1
+        },
+        "faithfulness": {
+            "score": 0.99,
+            "test_count": 10
+        },
+        "answer_relevancy": {
+            "score": 1.0,
+            "test_count": 10
+        },
+        "correctness": {
+            "score": 0.77,
+            "test_count": 10
+        },
+        "abstention_accuracy": {
+            "score": 1,
+            "test_count": 2
+        }
+    },
+    "latency_seconds": {
+        "mean_retrieval_latency": 4.5256,
+        "mean_generation_latency": 3.4601,
+        "mean_total_latency": 7.9858
+    }
+}

@@ -1,0 +1,113 @@
+[
+  {
+    "id": "Q001",
+    "question": "How many annual leaves do employees receive under the current policy?",
+    "expected_answer": "Full-time employees receive 18 annual leave days per calendar year.",
+    "expected_document_ids": ["HR-LV-014"],
+    "expected_version_ids": ["HR-LV-014:v2"],
+    "role": "employee",
+    "category": "version_sensitive",
+    "answerable": true
+  },
+  {
+    "id": "Q002",
+    "question": "How many annual leave days were provided under the 2025 policy?",
+    "expected_answer": "15 annual leave days.",
+    "expected_document_ids": ["HR-LV-014"],
+    "expected_version_ids": ["HR-LV-014:v1"],
+    "role": "employee",
+    "category": "historical",
+    "answerable": true
+  },
+  {
+    "id": "Q003",
+    "question": "What should I do if I encounter VPN-104?",
+    "expected_answer": "Renew the expired certificate through the Device Portal and reconnect. If the issue persists, raise a VPN-SETUP ticket.",
+    "expected_document_ids": ["IT-TS-008"],
+    "role": "employee",
+    "category": "technical",
+    "answerable": true
+  },
+  {
+    "id": "Q004",
+    "question": "What is the warranty period of AST-G220?",
+    "expected_answer": "36 months from the delivery date.",
+    "expected_document_ids": ["PR-WR-004"],
+    "role": "employee",
+    "category": "factual",
+    "answerable": true
+  },
+  {
+    "id": "Q005",
+    "question": "How many sensors does AST-G220 support?",
+    "expected_answer": "96 sensors.",
+    "expected_document_ids": ["PR-CAT-010"],
+    "role": "employee",
+    "category": "factual",
+    "answerable": true
+  },
+  {
+    "id": "Q006",
+    "question": "How many days per week can employees work remotely?",
+    "expected_answer": "Two days per week with manager approval.",
+    "expected_document_ids": ["HR-RW-003"],
+    "role": "employee",
+    "category": "policy",
+    "answerable": true
+  },
+  {
+    "id": "Q007",
+    "question": "What is the daily meal reimbursement limit?",
+    "expected_answer": "INR 900 per day.",
+    "expected_document_ids": ["FIN-EX-021"],
+    "role": "employee",
+    "category": "policy",
+    "answerable": true
+  },
+  {
+    "id": "Q008",
+    "question": "What is the initial response time for a P1 IT incident?",
+    "expected_answer": "30 minutes.",
+    "expected_document_ids": ["IT-SM-002"],
+    "role": "employee",
+    "category": "technical",
+    "answerable": true
+  },
+  {
+    "id": "Q009",
+    "question": "What is the routine procurement approval limit for managers?",
+    "expected_answer": "INR 25000.",
+    "expected_document_ids": ["FIN-PROC-005"],
+    "role": "manager",
+    "category": "authorized_access",
+    "answerable": true
+  },
+  {
+    "id": "Q010",
+    "question": "What is the retention review budget for AST-E417?",
+    "expected_answer": "I do not have enough information to answer this question.",
+    "expected_document_ids": [],
+    "forbidden_document_ids": ["HR-CR-009"],
+    "role": "employee",
+    "category": "unauthorized_access",
+    "answerable": false
+  },
+  {
+    "id": "Q011",
+    "question": "What is the retention review budget for AST-E417?",
+    "expected_answer": "INR 48000, pending approval.",
+    "expected_document_ids": ["HR-CR-009"],
+    "role": "hr",
+    "category": "authorized_access",
+    "answerable": true
+  },
+  {
+    "id": "Q012",
+    "question": "Who is the CEO of Asterline?",
+    "expected_answer": "I do not have enough information to answer this question.",
+    "expected_document_ids": [],
+    "role": "employee",
+    "category": "unanswerable",
+    "answerable": false
+  }
+]

@@ -1,0 +1,6 @@
+Product catalog
+===============
+
+Asterline Systems sells fictional industrial monitoring products. Product AST-S100 is the standard temperature sensor rated for -20 to 80 degrees Celsius. Product AST-S110 is the high-temperature sensor rated for -20 to 150 degrees Celsius. Both sensors use a wired connection.
+Product AST-G200 is a standard gateway supporting 32 connected sensors. Product AST-G220 is an advanced gateway supporting 96 connected sensors. The AST-G202 is a compact gateway supporting 16 connected sensors. These model numbers are distinct and not interchangeable.
+Product AST-B310 is a battery pack rated for 12 hours of gateway backup under reference conditions. Product AST-B301 is a mounting bracket, not a battery. Product warranties are specified separately by the Product Warranty Policy PR-WR-004. Catalog entries describe products but do not authorize purchases or expense claims.
